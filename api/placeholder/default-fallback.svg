@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <!-- 渐变背景 - 清晨古镇氛围 -->
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA07A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFB347;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 古镇建筑渐变 -->
+    <linearGradient id="building1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B7355;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6B4423;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="building2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9B8565;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7B5433;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 瓦片渐变 -->
+    <linearGradient id="roof" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A4A4A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2F2F2F;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 地面渐变 -->
+    <linearGradient id="ground" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#D2B48C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BC9B6A;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 光晕效果 -->
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 天空背景 -->
+  <rect width="800" height="600" fill="url(#sky)"/>
+  
+  <!-- 太阳光晕 -->
+  <circle cx="650" cy="120" r="120" fill="url(#sunGlow)"/>
+  <circle cx="650" cy="120" r="60" fill="#FFD700" opacity="0.8"/>
+  
+  <!-- 远山轮廓 -->
+  <path d="M 0 350 Q 100 280 200 320 Q 300 250 400 300 Q 500 220 600 280 Q 700 200 800 260 L 800 350 L 0 350 Z" 
+        fill="#6B8E9F" opacity="0.4"/>
+  <path d="M 0 380 Q 150 320 250 360 Q 350 290 450 340 Q 550 260 650 320 Q 750 240 800 290 L 800 380 L 0 380 Z" 
+        fill="#7A9EAE" opacity="0.3"/>
+  
+  <!-- 古镇建筑群 - 后排 -->
+  <!-- 建筑1 -->
+  <rect x="50" y="250" width="100" height="200" fill="url(#building1)" rx="3"/>
+  <path d="M 45 250 L 100 180 L 155 250 Z" fill="url(#roof)"/>
+  <rect x="70" y="280" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  <rect x="105" y="280" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  <rect x="75" y="350" width="50" height="80" fill="#4A3020" rx="3"/>
+  
+  <!-- 建筑2 -->
+  <rect x="170" y="220" width="120" height="230" fill="url(#building2)" rx="3"/>
+  <path d="M 165 220 L 230 140 L 295 220 Z" fill="url(#roof)"/>
+  <rect x="190" y="260" width="30" height="40" fill="#3A3A3A" rx="2"/>
+  <rect x="240" y="260" width="30" height="40" fill="#3A3A3A" rx="2"/>
+  <rect x="250" y="350" width="60" height="80" fill="#4A3020" rx="3"/>
+  
+  <!-- 建筑3 -->
+  <rect x="310" y="280" width="90" height="170" fill="url(#building1)" rx="3"/>
+  <path d="M 305 280 L 355 210 L 405 280 Z" fill="url(#roof)"/>
+  <rect x="330" y="310" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  <rect x="365" y="310" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  
+  <!-- 建筑4 -->
+  <rect x="420" y="240" width="110" height="210" fill="url(#building2)" rx="3"/>
+  <path d="M 415 240 L 475 160 L 535 240 Z" fill="url(#roof)"/>
+  <rect x="440" y="280" width="28" height="38" fill="#3A3A3A" rx="2"/>
+  <rect x="485" y="280" width="28" height="38" fill="#3A3A3A" rx="2"/>
+  <rect x="450" y="360" width="55" height="75" fill="#4A3020" rx="3"/>
+  
+  <!-- 建筑5 -->
+  <rect x="550" y="260" width="100" height="190" fill="url(#building1)" rx="3"/>
+  <path d="M 545 260 L 600 185 L 655 260 Z" fill="url(#roof)"/>
+  <rect x="570" y="300" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  <rect x="610" y="300" width="25" height="35" fill="#3A3A3A" rx="2"/>
+  
+  <!-- 建筑6 -->
+  <rect x="670" y="230" width="110" height="220" fill="url(#building2)" rx="3"/>
+  <path d="M 665 230 L 725 145 L 785 230 Z" fill="url(#roof)"/>
+  <rect x="695" y="270" width="28" height="38" fill="#3A3A3A" rx="2"/>
+  <rect x="740" y="270" width="28" height="38" fill="#3A3A3A" rx="2"/>
+  <rect x="705" y="350" width="60" height="80" fill="#4A3020" rx="3"/>
+  
+  <!-- 古镇建筑群 - 前排细节 -->
+  <!-- 红灯笼 -->
+  <ellipse cx="100" cy="210" rx="12" ry="15" fill="#DC143C"/>
+  <ellipse cx="100" cy="215" rx="10" ry="12" fill="#FF6B6B"/>
+  <line x1="100" y1="195" x2="100" y2="210" stroke="#8B4513" stroke-width="3"/>
+  
+  <ellipse cx="230" cy="180" rx="12" ry="15" fill="#DC143C"/>
+  <ellipse cx="230" cy="185" rx="10" ry="12" fill="#FF6B6B"/>
+  <line x1="230" y1="165" x2="230" y2="180" stroke="#8B4513" stroke-width="3"/>
+  
+  <ellipse cx="475" cy="200" rx="12" ry="15" fill="#DC143C"/>
+  <ellipse cx="475" cy="205" rx="10" ry="12" fill="#FF6B6B"/>
+  <line x1="475" y1="185" x2="475" y2="200" stroke="#8B4513" stroke-width="3"/>
+  
+  <!-- 石板路 -->
+  <rect x="0" y="450" width="800" height="150" fill="url(#ground)"/>
+  
+  <!-- 石板纹理 -->
+  <g fill="#C9A86C" opacity="0.6">
+    <rect x="20" y="470" width="80" height="30" rx="2"/>
+    <rect x="110" y="470" width="90" height="30" rx="2"/>
+    <rect x="210" y="470" width="75" height="30" rx="2"/>
+    <rect x="295" y="470" width="85" height="30" rx="2"/>
+    <rect x="390" y="470" width="80" height="30" rx="2"/>
+    <rect x="480" y="470" width="90" height="30" rx="2"/>
+    <rect x="580" y="470" width="85" height="30" rx="2"/>
+    <rect x="675" y="470" width="90" height="30" rx="2"/>
+    
+    <rect x="50" y="520" width="85" height="30" rx="2"/>
+    <rect x="145" y="520" width="80" height="30" rx="2"/>
+    <rect x="235" y="520" width="90" height="30" rx="2"/>
+    <rect x="335" y="520" width="75" height="30" rx="2"/>
+    <rect x="420" y="520" width="85" height="30" rx="2"/>
+    <rect x="515" y="520" width="80" height="30" rx="2"/>
+    <rect x="605" y="520" width="90" height="30" rx="2"/>
+    <rect x="705" y="520" width="80" height="30" rx="2"/>
+    
+    <rect x="30" y="570" width="90" height="30" rx="2"/>
+    <rect x="130" y="570" width="85" height="30" rx="2"/>
+    <rect x="225" y="570" width="80" height="30" rx="2"/>
+    <rect x="315" y="570" width="90" height="30" rx="2"/>
+    <rect x="415" y="570" width="75" height="30" rx="2"/>
+    <rect x="500" y="570" width="85" height="30" rx="2"/>
+    <rect x="595" y="570" width="90" height="30" rx="2"/>
+    <rect x="695" y="570" width="85" height="30" rx="2"/>
+  </g>
+  
+  <!-- 前景植物装饰 -->
+  <ellipse cx="30" cy="440" rx="40" ry="50" fill="#228B22" opacity="0.7"/>
+  <ellipse cx="750" cy="435" rx="45" ry="55" fill="#228B22" opacity="0.7"/>
+  
+  <!-- 中央信息区 - 半透明遮罩 -->
+  <rect x="200" y="180" width="400" height="240" fill="rgba(0,0,0,0.4)" rx="15"/>
+  <rect x="210" y="190" width="380" height="220" fill="rgba(255,255,255,0.95)" rx="12"/>
+  
+  <!-- 图标 -->
+  <text x="400" y="260" text-anchor="middle" fill="#1890ff" font-size="56" font-family="Arial">
+    🏛️
+  </text>
+  
+  <!-- 主标题 -->
+  <text x="400" y="320" text-anchor="middle" fill="#333" font-size="28" font-weight="bold" font-family="Arial, sans-serif">
+    景点图片
+  </text>
+  
+  <!-- 副标题 -->
+  <text x="400" y="360" text-anchor="middle" fill="#666" font-size="20" font-family="Arial, sans-serif">
+    暂时无法显示
+  </text>
+  
+  <!-- 装饰线 -->
+  <line x1="300" y1="385" x2="500" y2="385" stroke="#1890ff" stroke-width="2" opacity="0.5"/>
+  
+  <!-- 小提示 -->
+  <text x="400" y="410" text-anchor="middle" fill="#999" font-size="14" font-family="Arial, sans-serif">
+    图片加载中或已失效
+  </text>
+</svg>
